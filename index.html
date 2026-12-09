@@ -5,66 +5,87 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Mora Photos — A pause in time, owned together.</title>
   <meta name="description" content="Next-generation, family-first, AI-native open-source photo library & client." />
+  <link rel="icon" href="/mora-favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:title" content="Mora Photos" />
+  <meta property="og:description" content="A pause in time, owned together. Next-generation open-source family photo library." />
+  <meta property="og:image" content="https://moraphotos.com/mora-icon-1024.png" />
   <style>
-    :root { color-scheme: dark; }
+    :root { color-scheme: light dark; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       min-height: 100vh;
       display: grid;
       place-items: center;
-      background: radial-gradient(circle at 50% 25%, #232028 0%, #0d0f14 70%);
-      color: #f4f1ec;
+      background: #FDFBF8;
+      color: #161522;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
-      padding: 32px 20px;
+      padding: 40px 20px;
       -webkit-font-smoothing: antialiased;
     }
-    main { max-width: 640px; text-align: center; }
+    @media (prefers-color-scheme: dark) {
+      body { background: radial-gradient(circle at 50% 22%, #1d1c33 0%, #0f101b 70%); color: #f6f4f0; }
+      p.lead { color: #a7a5bc !important; }
+      a.secondary { border-color: rgba(255,255,255,0.16) !important; color: #f6f4f0 !important; background: rgba(255,255,255,0.04) !important; }
+      .badge { border-color: rgba(255,159,90,0.28) !important; background: rgba(255,159,90,0.1) !important; color: #ffb47c !important; }
+      footer { color: #6e6c82 !important; }
+    }
+    main { max-width: 620px; text-align: center; }
+    .mark {
+      width: 104px;
+      height: 104px;
+      margin: 0 auto 24px;
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: 0 14px 36px rgba(63, 82, 230, 0.14), 0 4px 12px rgba(255, 94, 87, 0.12);
+    }
+    .mark img { width: 100%; height: 100%; display: block; }
     .badge {
       display: inline-block;
-      padding: 6px 14px;
+      padding: 5px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 208, 165, 0.25);
-      background: rgba(255, 196, 145, 0.08);
-      color: #f6cfa7;
-      font-size: 13px;
-      letter-spacing: 0.04em;
-      margin-bottom: 24px;
+      border: 1px solid rgba(255, 94, 87, 0.22);
+      background: rgba(255, 94, 87, 0.07);
+      color: #d94640;
+      font-size: 12.5px;
+      font-weight: 550;
+      letter-spacing: 0.03em;
+      margin-bottom: 18px;
     }
     h1 {
-      font-size: clamp(40px, 7vw, 64px);
-      font-weight: 650;
-      letter-spacing: -0.03em;
-      line-height: 1.08;
+      font-size: clamp(40px, 7vw, 62px);
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      line-height: 1.06;
       margin-bottom: 18px;
-      background: linear-gradient(135deg, #fff8f0 0%, #f5cfa6 55%, #d9b5ff 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
     }
     p.lead {
-      font-size: 19px;
-      line-height: 1.6;
-      color: #b7b3bc;
-      margin-bottom: 36px;
+      font-size: 18.5px;
+      line-height: 1.62;
+      color: #5b596e;
+      margin-bottom: 34px;
     }
-    .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     a.btn {
       display: inline-flex;
       align-items: center;
       padding: 12px 22px;
       border-radius: 12px;
       text-decoration: none;
-      font-weight: 550;
+      font-weight: 600;
       font-size: 15px;
       transition: transform .15s ease, opacity .15s ease;
     }
     a.btn:hover { transform: translateY(-1px); opacity: .92; }
-    a.primary { background: #f6cfa7; color: #121015; }
-    a.secondary { border: 1px solid rgba(255,255,255,0.16); color: #f4f1ec; background: rgba(255,255,255,0.04); }
-    footer { margin-top: 56px; font-size: 13px; color: #74707c; }
+    a.primary { background: linear-gradient(135deg, #FF5E57 0%, #7A5CFA 100%); color: #ffffff; }
+    a.secondary { border: 1px solid rgba(22,21,34,0.14); color: #161522; background: rgba(22,21,34,0.03); }
+    footer { margin-top: 56px; font-size: 13px; color: #8c899e; }
   </style>
 </head>
 <body>
   <main>
+    <div class="mark"><img src="/mora-icon.svg" alt="Mora Photos icon" /></div>
     <div class="badge">Open-Source · Self-Hosted · Family-First</div>
     <h1>Mora Photos</h1>
     <p class="lead">
